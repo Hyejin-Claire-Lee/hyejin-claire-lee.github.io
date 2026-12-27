@@ -5,7 +5,9 @@ links:
   GitHub: https://github.com/Hyejin-Claire-Lee
   CV:
   Scholar:
+bio: I study how to protect personal information in motion data. My work connects differential privacy with virtual reality for rehabilitation.
 sections:
+  News: []
   Research:
     - title: Differential privacy
       text: How does adding noise affect what we can learn from data and what we can infer about an individual?
@@ -21,6 +23,8 @@ sections:
       links:
         Live demo:
         Code:
+  Writing: []
+  Grants: []
   Talks: []
   Teaching: []
   Awards: []
@@ -28,13 +32,36 @@ sections:
 ---
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ page.display_name }} · Privacy Research</title>
+<meta name="description" content="{{ page.bio }}">
 <style>
-body{margin:auto;width:min(90%,960px);background:#fafaf7;color:#172d33;font:17px/1.6 system-ui}nav,header,section,article{display:flex;align-items:center;gap:24px}nav{padding:20px 0;flex-wrap:wrap;font-size:15px}b{margin-right:auto}a{color:#12665d;display:inline-flex;align-items:center;gap:6px;text-decoration:none;min-height:44px}a:hover{text-decoration:underline}header,section,footer{border-top:1px solid #cbd5d1;padding:36px 0}header{padding:64px 0;justify-content:space-between}h1,h3{font:normal clamp(46px,7vw,78px)/1.1 Georgia;margin:0;letter-spacing:-.04em}h3{font-size:27px;letter-spacing:-.02em}p{margin:9px 0;color:#465b60}h2,small{font:600 12px/2 system-ui;text-transform:uppercase;letter-spacing:.12em;color:#12665d;margin:0}section{align-items:start}h2{flex:0 0 23%}article{display:block}article+article{margin-top:28px}a+a{margin-left:15px}header>svg{width:35%}footer{font-size:14px}@media(max-width:670px){header>svg{display:none}section{display:block}h2{margin-bottom:18px}nav{gap:12px}header{padding:40px 0}}
+*{box-sizing:border-box}html{scroll-padding-top:88px}body{background:#fff;color:#15253b;margin:auto;width:min(1060px,90%);font:16px/1.65 system-ui;--blue:#1954ac;--line:1px solid #dae2ec}a{display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:none;color:var(--blue);font-weight:550;font-size:15px}a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:5px}:focus-visible{outline:2px solid #1954ac;outline-offset:3px}nav,footer,label{display:flex;align-items:center;gap:24px}nav{position:sticky;top:0;background:white;z-index:2;overflow:auto;border-bottom:var(--line);padding:10px 0;white-space:nowrap}nav a{color:#34475f}.brand{margin-right:auto;color:#142441;font: bold 21px Georgia}.brand svg{color:var(--blue)}header{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:7%;padding:64px 0}h1,h2,h3,p,figure{margin:0}h1,h2{font:normal clamp(48px,6vw,76px)/1.12 Georgia;letter-spacing:-.045em}h2{font-size:34px;margin-bottom:24px}h3{font-size:21px;letter-spacing:-.025em;line-height:1.35}p{color:#455569;margin:9px 0 14px}.role{color:var(--blue);font-weight:600;margin:8px 0 17px}header p{font-size:18px}.action{border:1px solid #ccd7e6;border-radius:7px;padding:0 14px;margin:6px 8px 0 0}.action:hover{background:#eef5ff}figure{min-width:0}figure svg{display:block;width:100%}label,figcaption,small,footer{font-size:14px;color:#455569}label{gap:12px;min-height:44px}input{flex:1;min-width:50px;accent-color:var(--blue);cursor:pointer}output{color:var(--blue);font-weight:650;min-width:54px}section,footer{border-top:var(--line);padding:36px 0}section{counter-increment:part}h2:before{content:counter(part,decimal-leading-zero) ' /';font:500 14px monospace;color:var(--blue);letter-spacing:0;margin-right:15px;vertical-align:middle}#research .items{display:grid;grid-template-columns:1fr 1fr;gap:7%}article{padding-bottom:12px}small{display:block;color:var(--blue);margin-top:4px}summary{cursor:pointer;color:var(--blue);font-weight:550;padding:9px 0}details p{max-width:68ch}footer{justify-content:space-between}footer a{white-space:nowrap}@media(max-width:760px){header,#research .items{display:block}header{padding:36px 0}figure{margin:35px auto 0;max-width:420px}nav{gap:16px}.brand{font-size:17px}header p{font-size:16px}section{padding:26px 0}h2{font-size:29px}h3{font-size:19px}nav a{font-size:14px}}
 </style><body id="home">
 {% capture icon %}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 4H3v13h13v-5M9 11l8-8m-7 0h7v7"/></svg>{% endcapture %}
-<nav><b>{{ page.display_name }}</b>{% for s in page.sections %}{% if s[1].size > 0 %}<a href="#{{ s[0] | slugify }}">{{ s[0] }}</a>{% endif %}{% endfor %}</nav>
-<header><div><h1>{{ page.display_name }}</h1><p>{{ page.role }}</p>{% for l in page.links %}{% if l[1] %}<a href="{{ l[1] }}" target="_blank" rel="noopener">{{ icon }}{{ l[0] }}</a>{% endif %}{% endfor %}</div>
-<svg viewBox="0 0 320 150" aria-hidden="true"><defs><path id="bell" d="M0 140C83 140 78 12 130 12S177 140 260 140"/></defs>{% for i in (0..12) %}<use href="#bell" x="{{ i | times: 5 }}" stroke="#137c73" stroke-opacity=".55" fill="none"/>{% endfor %}</svg></header>
+<nav aria-label="Main"><a class="brand" href="#home"><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M1 23Q8 22 11 3Q14 22 21 23"/><path d="M9 23Q16 22 19 3Q22 22 29 23" stroke="#00877c"/></svg>{{ page.display_name }}</a>
+{% for s in page.sections %}{% if s[1].size > 0 %}<a href="#{{ s[0] | slugify }}">{{ s[0] }}</a>{% endif %}{% endfor %}</nav>
+<main><header><div><h1>{{ page.display_name }}</h1><p class="role">{{ page.role }}</p><p>{{ page.bio }}</p>
+{% for l in page.links %}{% if l[1] %}<a class="action" href="{{ l[1] | escape }}" target="_blank" rel="noopener" title="Open {{ l[0] }} in a new tab">{{ icon }}{{ l[0] }}</a>{% endif %}{% endfor %}<a href="#projects" class="action">PILab ↓</a></div>
+<figure id="example"><strong>How much does one person change?</strong>
+<svg viewBox="0 0 400 178" role="img" aria-label="Laplace densities for two counts one apart. Lower epsilon increases overlap."><path stroke="#dce4ef" d="M0 48H400M0 98H400M0 148H400"/><g stroke-width="2.5"><path id="left" stroke="#1954ac" fill="#1954ac18"/><path id="right" stroke="#008276" fill="#00827620" stroke-dasharray="6 3"/></g><g text-anchor="middle" font-size="14"><text x="170" y="169" fill="#1954ac">10</text><text x="230" y="169" fill="#00766a">11</text></g></svg>
+<label>Privacy budget<input id="budget" type="range" min="0.3" max="3" step="0.1" value="2"><output for="budget"></output></label>
+<figcaption>Two counts differ by one person. Lower ε to see how Laplace noise makes their outputs harder to distinguish.</figcaption></figure></header>
 {% for s in page.sections %}{% if s[1].size > 0 %}
-<section id="{{ s[0] | slugify }}"><h2>{{ s[0] }}</h2><div>{% for item in s[1] %}<article><h3>{{ item.title | escape }}</h3><small>{{ item.date }}</small><p>{{ item.text | escape }}</p>{% for l in item.links %}{% if l[1] %}<a href="{{ l[1] }}" target="_blank" rel="noopener">{{ icon }}{{ l[0] }}</a>{% endif %}{% endfor %}</article>{% endfor %}</div></section>
-{% endif %}{% endfor %}<footer><a href="#home">↑ Back to top</a></footer></body></html>
+<section id="{{ s[0] | slugify }}"><h2>{{ s[0] }}</h2><div class="items">{% for item in s[1] %}
+<article><h3>{{ item.title | escape }}</h3>{% if item.date %}<small>{{ item.date }}</small>{% endif %}<p>{{ item.text | escape }}</p>
+{% for l in item.links %}{% if l[1] %}<a class="action" href="{{ l[1] | escape }}" target="_blank" rel="noopener" title="Open {{ l[0] }} in a new tab">{{ icon }}{{ l[0] }}</a>{% endif %}{% endfor %}
+{% if item.title == 'PILab' %}<details><summary>How the count example works</summary><p>Imagine releasing the number of participants in a study. The true count is 10 without one participant and 11 with them. Each curve shows the probability density of the released count after adding Laplace noise with scale 1/ε. A smaller ε spreads both curves out, increasing privacy and the expected absolute error.</p><a href="#example">Adjust ε above ↑</a></details>{% endif %}</article>
+{% endfor %}</div></section>{% endif %}{% endfor %}</main>
+<footer>© {{ site.time | date: '%Y' }} {{ page.display_name }}<a href="#home">Back to top ↑</a></footer>
+<script>
+const slider=document.querySelector('#budget');
+function draw(){
+ const e=Number(slider.value);
+ document.querySelector('output').textContent='ε = '+e.toFixed(1);
+ for(const [id,m] of [['left',170],['right',230]]){
+ let d='M0 148';
+ for(let x=0;x<=400;x++) d+='L'+x+' '+(148-46*e*Math.exp(-e*Math.abs(x-m)/60)).toFixed(2);
+ document.getElementById(id).setAttribute('d',d+'L400 148');
+ }
+}
+slider.addEventListener('input',draw);draw();
+</script></body></html>
